@@ -1,0 +1,72 @@
+06.03 3:41 PM
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiwan Jyoti Official Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <div class="max-w-6xl mx-auto p-4 md:p-8">
+        <header class="bg-blue-900 text-white p-8 rounded-t-2xl shadow-xl text-center">
+            <h1 class="text-4xl font-bold">Jiwan Jyoti Sr. Sec. Public School</h1>
+            <p class="text-blue-200 mt-2">Sector-4, Gurugram, Haryana | Affiliated to CBSE/Haryana Board</p>
+        </header>
+
+        <main class="grid md:grid-cols-2 gap-8 mt-8">
+            <section class="bg-white p-6 rounded-xl shadow-md border-l-4 border-yellow-500">
+                <h2 class="text-2xl font-bold mb-4 text-blue-900">Student Profile</h2>
+                <p><strong>Name:</strong> Anshu (Himanshu)</p>
+                <p><strong>Class:</strong> 9th</p>
+                <p><strong>Email:</strong> jiwanjyotinj@gmail.com</p>
+                <p><strong>Contact:</strong> 0124-2328165</p>
+            </section>
+
+            <section class="bg-white p-6 rounded-xl shadow-md border-l-4 border-red-500">
+                <h2 class="text-2xl font-bold mb-4 text-blue-900">Redressal & Harassment Committee</h2>
+                <ul class="text-sm space-y-1">
+                    <li>Dr. Neeraj Jain (Grievance Officer)</li>
+                    <li>Mrs. Sarita Yadav</li>
+                    <li>Mrs. Sarita Sharma</li>
+                    <li>Mrs. Ranjana Khera</li>
+                </ul>
+            </section>
+
+            <section class="bg-white p-6 rounded-xl shadow-md border-l-4 border-green-500 md:col-span-2">
+                <h2 class="text-2xl font-bold mb-4 text-blue-900">Infrastructure Details</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div class="p-3 bg-slate-100 rounded">Area: 7662 SqYd</div>
+                    <div class="p-3 bg-slate-100 rounded">Built-up: 33000 SqFt</div>
+                    <div class="p-3 bg-slate-100 rounded">Playground: 6500 SqYd</div>
+                    <div class="p-3 bg-slate-100 rounded">Library: 2590+ Books</div>
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-xl shadow-md border-l-4 border-blue-600 md:col-span-2">
+                <h2 class="text-2xl font-bold mb-4 text-blue-900">Fee Schedule</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full border text-left">
+                        <tr class="bg-slate-100"><th class="p-2 border">Class</th><th class="p-2 border">Admission</th><th class="p-2 border">Monthly</th></tr>
+                        <tr><td class="p-2 border">Pre-Nursery - I</td><td class="p-2 border">9,000</td><td class="p-2 border">1,200</td></tr>
+                        <tr><td class="p-2 border">Class II - V</td><td class="p-2 border">9,500</td><td class="p-2 border">1,250</td></tr>
+                        <tr><td class="p-2 border">Class VI - VII</td><td class="p-2 border">10,000</td><td class="p-2 border">1,300</td></tr>
+                        <tr><td class="p-2 border">Class IX</td><td class="p-2 border">11,000</td><td class="p-2 border">1,600</td></tr>
+                        <tr><td class="p-2 border">Class X</td><td class="p-2 border">15,000</td><td class="p-2 border">1,700</td></tr>
+                        <tr><td class="p-2 border">Class XI</td><td class="p-2 border">13,500</td><td class="p-2 border">2,000 - 2,200</td></tr>
+                        <tr><td class="p-2 border">Class XII</td><td class="p-2 border">22,000</td><td class="p-2 border">2,200 - 2,400</td></tr>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer class="mt-12 text-center p-6 border-t border-slate-200">
+            <p class="text-slate-500 italic">This website created by anshu (Himanshu)</p>
+        </footer>
+    </div>
+</body>
+</html>
+
